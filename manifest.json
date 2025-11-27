@@ -1,0 +1,9 @@
+{
+  "name": "Ultra Football Live",
+  "short_name": "FootballLive",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f1e",
+  "theme_color": "#00ff88",
+  "icons": [{"src": "https://i.imgur.com/7vE3K8P.png", "sizes": "192x192", "type": "image/png"}]
+}
